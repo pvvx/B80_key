@@ -21,5 +21,7 @@ Holding the button for 15 seconds resets settings.
 
 <img width="329" height="566" alt="image" src="https://github.com/user-attachments/assets/1e64b91f-387a-44bb-b268-280bee160c3d" />
 
-<img width="484" height="279" alt="image" src="https://github.com/user-attachments/assets/fe3c06e4-ec1d-49fb-ab6a-2b53a6e8f2b6" />
+
+<img width="432" height="846" alt="image" src="https://github.com/user-attachments/assets/c836fbb6-7650-480e-b5e1-a0d4eb50056c" />
+
 
